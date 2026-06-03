@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.HFSAAApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_hfsaa_solid</item>
+        <item name="android:statusBarColor">@color/hfsaa_background_cream</item>
+        <item name="android:navigationBarColor">@color/hfsaa_background_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="colorPrimary">@color/hfsaa_tab_green</item>
+        <item name="colorOnPrimary">@color/hfsaa_text_on_green</item>
+        <item name="colorSurface">@color/hfsaa_card_background</item>
+    </style>
+
+    <style name="Theme.HFSAAApplication" parent="Base.Theme.HFSAAApplication" />
+
+    <style name="Theme.HFSAAApplication.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/hfsaa_tab_green</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/hfsaa_logo_text</item>
+        <item name="postSplashScreenTheme">@style/Theme.HFSAAApplication</item>
+    </style>
+</resources>

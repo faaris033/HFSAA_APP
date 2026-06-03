@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hfsaa_background_cream">#FF121411</color>
+    <color name="hfsaa_text_on_green">#FFECEFE4</color>
+    <color name="hfsaa_hint_on_green">#B3E8EBDD</color>
+    <color name="hfsaa_search_field_bg">#33FFFFFF</color>
+    <color name="hfsaa_card_background">#FF1E221C</color>
+</resources>

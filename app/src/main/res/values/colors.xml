@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Solid app background (bright lime, no pattern) -->
+    <color name="hfsaa_background_lime">#FF8FF043</color>
+    <!-- Main screens: soft cream -->
+    <color name="hfsaa_background_cream">#FFF4F7E4</color>
+    <!-- All / Favorites tab bar -->
+    <color name="hfsaa_tab_green">#FF6CAD63</color>
+    <color name="hfsaa_tab_text_muted">#CCFFFFFF</color>
+    <color name="hfsaa_ripple_on_tab">#33FFFFFF</color>
+
+    <!-- HFSAA brand (lime banner gradient) -->
+    <color name="hfsaa_green_start">#F3F8B2</color>
+    <color name="hfsaa_green_mid">#D5E86A</color>
+    <color name="hfsaa_green_end">#B8D94A</color>
+    <color name="hfsaa_cream">#FFFDD0</color>
+    <color name="hfsaa_text_on_green">#FF1A1A1A</color>
+    <color name="hfsaa_hint_on_green">#99000000</color>
+    <color name="hfsaa_search_field_bg">#E8FFFFFF</color>
+
+    <!-- Cards & About panel -->
+    <color name="hfsaa_card_background">#FFFEFBF0</color>
+
+    <!-- Support primary action: dark green on cream card for readable contrast -->
+    <color name="hfsaa_support_button_bg">#3D5C14</color>
+
+    <color name="hfsaa_rating_star">#FF6CAD63</color>
+
+    <color name="favorite_heart_filled">#FFE53935</color>
+</resources>

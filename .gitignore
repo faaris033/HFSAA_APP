@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+local.properties
+.DS_Store
+.externalNativeBuild
+.cxx
+
+# Build outputs
+/build
+/app/build
+*.apk
+*.aab
+
+# IDE (keep shared config, ignore machine-local noise)
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/runConfigurations.xml
+
+# Nested duplicate project tree (if present from IDE copy)
+/HFSAAApplication/
+
+/captures
+
+# Local artifacts (do not commit)
+*.zip
+*.mp4
+*.mov

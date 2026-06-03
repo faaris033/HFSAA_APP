@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">HFSAA Restaurants</string>
+    <string name="app_title_full">HFSAA certified restaurants</string>
+    <string name="home_tagline">Find certified restaurants by HFSAA across the country.</string>
+    <string name="hfsaa_logo_content_description">Halal Food Standards Alliance of America banner logo</string>
+    <string name="search_hint">Search by name, city, or address</string>
+    <string name="status_loading">Loading certified restaurants from HFSAA… Pull down anytime to refresh.</string>
+    <string name="status_loaded">Showing %1$d restaurants from HFSAA.</string>
+    <string name="status_loaded_filtered">Showing %1$d restaurants (of %2$d loaded). Clear search or choose All chapters for the full list.</string>
+    <string name="filter_chapter_hint">Chapter / region</string>
+    <string name="filter_all_chapters">All chapters</string>
+    <string name="status_error">Could not load listings. Check your connection and try again.</string>
+
+    <string name="near_me_label">Near me (within %1$d mi, closest first)</string>
+    <string name="near_me_drive_hint">About a one-hour drive at typical highway speeds for this %1$d mi radius.</string>
+    <string name="status_near_me_showing">%1$d restaurants within %2$d mi of you.</string>
+    <string name="status_near_me_empty">No restaurants within %1$d mi. Try turning off Near me or searching another city.</string>
+    <string name="location_permission_denied">Location is off. Turn on Near me in settings or allow location when prompted.</string>
+    <string name="location_unavailable">Could not read your location. Try again or check GPS.</string>
+    <string name="distance_nearby">Nearby</string>
+    <string name="distance_miles_away">%.1f mi away</string>
+    <string name="rating_content_description">Your rating, 1 to 5 stars</string>
+
+    <string name="last_updated">Updated %1$s</string>
+    <string name="last_updated_never">Pull down to refresh listings.</string>
+
+    <string name="onboarding_title">Welcome</string>
+    <string name="onboarding_message">HFSAA certifies restaurants and other locations to a high Halal standard so Muslims can eat with confidence.\n\n• Listings are loaded from HFSAA’s public directory and update when you refresh.\n\n• Your location is used only when you turn on Near me; it is not required to browse the full list.\n\nTap Got it to continue.</string>
+    <string name="onboarding_got_it">Got it</string>
+
+    <string name="tab_all_listings">All</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_settings">Settings</string>
+    <string name="favorite_add_description">Add to favorites</string>
+    <string name="favorite_remove_description">Remove from favorites</string>
+    <string name="status_favorites_empty">No favorites yet. Tap the heart on a listing to save it here.</string>
+    <string name="status_favorites_none_match">No favorites match your search or filters.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_near_me_section">Near me distance</string>
+    <string name="settings_near_me_summary">Restaurants within %1$d miles are shown when Near me is on (5–75 mi, steps of 5).</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_theme_system">Match device (system)</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+
+    <string name="action_call">Call</string>
+    <string name="action_open_website">Open website</string>
+    <string name="action_copy_address">Copy address</string>
+    <string name="clipboard_label_address">Address</string>
+    <string name="toast_address_copied">Address copied</string>
+    <string name="copy_address_empty">No address to copy</string>
+
+    <string name="about_title">About HFSAA</string>
+    <string name="about_content_who_title">Who are we?</string>
+    <string name="about_content_who_body">HFSAA was established by traditionally trained Islamic scholars who were concerned about the state of Halal in the USA. They performed research on the Halal models implemented in various countries, conducted awareness programs for the local US communities, and developed a solution that prioritizes traditional religious values that steer clear of contentious practices. Check the next section to see if you recognize any of our team members!</string>
+    <string name="about_content_what_title">What do we do?</string>
+    <string name="about_content_what_body">We provide Halal certification for everything in the meat supply chain, foods, cosmetics, chemicals, and more. There is a plethora of differences of opinion amongst Islamic scholars when it comes to Halal. We’re implementing a higher standard to ensure that any Muslim is able to consume our certified products regardless of what their personal stance may be on such issues. We are proud to be able to provide a higher standard of Halal!</string>
+    <string name="about_content_why_title">Why HFSAA?</string>
+    <string name="about_content_why_body">Standards, Scholars, and Service. Our Islamic scholars aren’t a separate team that’s rarely consulted or honorary names added to our website to garner legitimacy. At HFSAA, Islamic scholars participate at every level, from the board to the day to day inspections, ensuring we’re staying true to our commitment to the community to enforce a high standard of Halal. We strive to provide excellent service to businesses seeking Halal certification, reflecting our faith based values.</string>
+
+    <string name="support_title">Support Our Mission</string>
+    <string name="support_intro">HFSAA is a 501(c)(3) nonprofit. Your support helps sustain certification, education, and community programs across the country.</string>
+    <string name="support_website_button">Donate &amp; support HFSAA</string>
+    <string name="support_contact_url">https://www.hfsaa.org/donate</string>
+</resources>
